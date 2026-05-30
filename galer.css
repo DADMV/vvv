@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:'Montserrat',sans-serif;
+    min-height:100vh;
+}
+
+/* ===== FONDO ===== */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url("fondo/taza.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    z-index:-2;
+}
+
+/* ===== MENU ===== */
+
+.menu{
+    text-align:center;
+    padding:30px 0;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#fff;
+    letter-spacing:4px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#fff;
+}
+
+/* ===== TITULO ===== */
+
+.titulo{
+    text-align:center;
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:#fff;
+
+    font-size:60px;
+
+    margin-bottom:40px;
+
+    font-weight:500;
+}
+
+/* ===== CONTENEDOR VIDEO ===== */
+
+.galeria{
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding-bottom:40px;
+}
+
+/* ===== TARJETA ===== */
+
+.foto{
+    width:100%;
+
+    transition:.3s;
+}
+
+.foto:hover{
+    transform:translateY(-5px);
+}
+
+/* ===== VIDEO ===== */
+
+.foto video{
+    width:100%;
+
+    max-width:900px;
+
+    height:auto;
+
+    display:block;
+}
+
+/* ===== TITULO VIDEO ===== */
+
+.foto h3{
+    text-align:center;
+
+    padding:15px;
+
+    color:#fff;
+
+    font-weight:300;
+
+    letter-spacing:2px;
+
+    font-size:14px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:700px){
+
+    .titulo{
+        font-size:42px;
+    }
+
+    .galeria{
+        width:95%;
+    }
+}
